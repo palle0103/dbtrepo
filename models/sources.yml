@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: s1
+    database: DEV_DB
+    schema: BRONZE
+    tables:
+      - name: customers

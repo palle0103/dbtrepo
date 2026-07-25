@@ -1,0 +1,22 @@
+version: 2
+
+models:
+  - name: t_customer
+    columns:
+      - name: customer_id
+        data_tests:
+          - not_null
+          - unique
+
+  - name: t_order
+    columns:
+      - name: order_id
+        data_tests:
+          - not_null
+          - unique
+      - name: customer_id
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('t_customer')
+                field: customer_id

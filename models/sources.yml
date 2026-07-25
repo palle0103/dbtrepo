@@ -6,3 +6,5 @@ sources:
     schema: BRONZE
     tables:
       - name: customers
+      - name: orders
+      - name: employee
